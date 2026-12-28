@@ -24,7 +24,7 @@
     <gwc.version>2.0.1</gwc.version>
     <spring.version>7.0.9</spring.version>
     <spring.security.version>7.1.1</spring.security.version>
-    <mcp.sdk.version>2.1.0</mcp.sdk.version>
+    <mcp.sdk.version>2.2.1</mcp.sdk.version>
     <jackson.version>2.22.4</jackson.version>
     <spring-boot.version>4.1.1</spring-boot.version>
     <wicket.version>10.11.0</wicket.version>
